@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Ninho do Gavião — Brew Guide · Lucca Cafés Especiais</title>
+<meta name="description" content="87,5 pts SCA. Natural Fermentado. Jaboti, Paraná. Receita V60 e Prensa Francesa por Igor Tsunemi.">
+<meta property="og:title" content="Ninho do Gavião — Brew Guide · Lucca">
+<meta property="og:description" content="87,5 pts SCA. Natural fermentado. Jaboti, Paraná.">
+<meta property="og:image" content="https://i.imgur.com/ADMsTNB.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Outfit:wght@300;400;500&family=Space+Mono:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="prog"></div>
+
+<!-- ═══ NAV ═══ -->
+<nav class="nav" id="nav">
+  <a href="https://luccacafesespeciais.com.br/" class="nav-brand">
+    <span class="nav-logo">Lucca</span>
+    <span class="nav-sub" id="navSub">Ninho do Gavião · V60</span>
+  </a>
+  <div class="nav-actions">
+    <button class="nav-btn" id="focusNavBtn" onclick="toggleFocus()" title="Modo timer">◎</button>
+    <button class="nav-btn" onclick="doShare()" title="Compartilhar">⤴</button>
+    <button class="nav-btn" onclick="window.print()" title="Salvar PDF">↓</button>
+  </div>
+</nav>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero" id="hero">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="hero-body">
+    <div class="hero-kicker">Norte Pioneiro · Paraná · Lote 87,5 pts</div>
+    <h1>Ninho<br><em>do Gavião</em></h1>
+    <div class="hero-notes">Morango · Caramelo · Mascavo</div>
+    <div class="hero-tags">
+      <span>Natural Fermentado</span>
+      <span>·</span>
+      <span>Catucaí Amarelo 2SL</span>
+      <span>·</span>
+      <span>620 m</span>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <span>Scroll</span>
+    <div class="scroll-tick"></div>
+  </div>
+</section>
+
+<!-- ═══ STORY ═══ -->
+<section class="story">
+  <div class="wrap">
+    <div class="story-ghost r">620</div>
+    <span class="label r d1">A origem</span>
+    <h2 class="r d2">Jaboti,<br><em>Paraná.</em></h2>
+    <p class="story-lead r d3">
+      A 620 metros, onde o frio do sul chega primeiro e a maturação acontece devagar,
+      <em>Achiles Sebode</em> cultiva um café que não tem pressa.
+    </p>
+    <div class="prose r">
+      <p>
+        Jaboti é uma cidade pequena no Norte Pioneiro do Paraná. Pouco mais de três mil
+        habitantes, uma praça, a memória de quem chegou aqui para plantar. E, nos arredores,
+        sítios que cultivam café com o rigor de quem sabe que o terroir não mente.
+      </p>
+      <p>
+        O clima mais ameno de altitude estica o ciclo da planta em semanas.
+        Cada semana a mais no pé é açúcar acumulado, aroma concentrado, complexidade
+        que nenhum processo artificial consegue fabricar. É a paciência que separa
+        este lote de qualquer outro café do estado.
+      </p>
+      <p>
+        A variedade é <strong>Catucaí Amarelo 2SL</strong> — linhagem brasileira reconhecida
+        pelo potencial aromático quando colhida no ponto exato. O processo é
+        <strong>Natural Fermentado</strong>: frutos maduros, colhidos à mão, fermentados
+        inteiros com a casca. Esse contato prolongado com a polpa imprime no grão
+        a intensidade de morango e o final adocicado que lembra mascavo derretendo.
+      </p>
+    </div>
+
+    <div class="producer r" style="margin-top:56px">
+      <div class="producer-photo-wrap">
+        <img src="https://i.imgur.com/QNtCbmv.jpeg" alt="Produtor — Sítio Ninho do Gavião" loading="lazy">
+      </div>
+      <div class="producer-info">
+        <div>
+          <div class="producer-role">Produtor</div>
+          <div class="producer-name">Achiles Henrique<br>Mario Sebode</div>
+          <p class="producer-desc">
+            Cultiva café no Sítio Ninho do Gavião há mais de uma geração.
+            Colheita seletiva manual, fermentação controlada.
+            Um dos poucos produtores do Paraná com pontuação SCA acima de 87 pontos.
+          </p>
+        </div>
+        <div class="producer-coord">23°44′S · 50°15′W · Jaboti — PR</div>
+      </div>
+    </div>
+
+    <blockquote class="pull r">
+      "Uma xícara que respira o terroir paranaense
+      e a paciência de quem cultiva sem atalhos."
+      <span class="pull-by">Igor Tsunemi · Curador Lucca</span>
+    </blockquote>
+
+    <div class="facts r">
+      <div class="fact"><div class="fact-l">Propriedade</div><div class="fact-v">Sítio Ninho do Gavião</div></div>
+      <div class="fact"><div class="fact-l">Produtor</div><div class="fact-v">Achiles Henrique<small>Mario Sebode</small></div></div>
+      <div class="fact"><div class="fact-l">Região</div><div class="fact-v">Norte Pioneiro<small>Paraná, Brasil</small></div></div>
+      <div class="fact"><div class="fact-l">Município</div><div class="fact-v">Jaboti — PR</div></div>
+      <div class="fact"><div class="fact-l">Altitude</div><div class="fact-v">620 m</div></div>
+      <div class="fact"><div class="fact-l">Variedade</div><div class="fact-v">Catucaí Amarelo 2SL</div></div>
+      <div class="fact"><div class="fact-l">Processo</div><div class="fact-v">Natural Fermentado</div></div>
+      <div class="fact"><div class="fact-l">Perfil</div><div class="fact-v">Frutado · Doce</div></div>
+    </div>
+
+    <div class="stock r">
+      <div class="stock-head">
+        <span class="stock-label">Disponibilidade do lote</span>
+        <span class="stock-pct">32% restante</span>
+      </div>
+      <div class="stock-track">
+        <div class="stock-fill" id="stockFill" data-pct="32"></div>
+      </div>
+      <div class="stock-note">Lote limitado — colheita 2024. Quando acabar, acabou.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ TASTING ═══ -->
+<section class="tasting">
+  <div class="tasting-ghost" aria-hidden="true">Sensorial</div>
+  <div class="wrap">
+    <div class="tasting-intro">
+      <span class="label r">Perfil sensorial</span>
+      <h2 class="r">Morango.<br>Caramelo. <em>Mascavo.</em></h2>
+      <p class="tasting-lead r">
+        Abre com aroma de frutas vermelhas e mascavo.
+        Na boca, <em>morango maduro</em> e acidez cítrica que sustenta sem pesar.
+        O retrogosto é longo — volta em caramelo, quase mel.
+        Uma xícara que muda enquanto esfria.
+      </p>
+    </div>
+
+    <div class="flavor-grid r" id="flavorGrid">
+      <div class="flavor-card">
+        <div class="flavor-rank">Nota 01 · Sabor principal</div>
+        <div class="flavor-big">Morango</div>
+        <div class="flavor-desc">Maduro, quase compota. Aparece logo no primeiro gole e permanece no centro da xícara do início ao fim.</div>
+        <div class="flavor-intensity">
+          <div class="flavor-int-track"><div class="flavor-int-fill" data-w="90"></div></div>
+          <span class="flavor-int-label">Intensidade alta</span>
+        </div>
+      </div>
+      <div class="flavor-card">
+        <div class="flavor-rank">Nota 02 · Retrogosto</div>
+        <div class="flavor-big">Caramelo</div>
+        <div class="flavor-desc">Surge no final — doce, seco, persistente. Lembra caramelo úmido ou mel de cana levemente tostado.</div>
+        <div class="flavor-intensity">
+          <div class="flavor-int-track"><div class="flavor-int-fill" data-w="75"></div></div>
+          <span class="flavor-int-label">Intensidade média-alta</span>
+        </div>
+      </div>
+      <div class="flavor-card">
+        <div class="flavor-rank">Nota 03 · Doçura &amp; aroma</div>
+        <div class="flavor-big">Mascavo</div>
+        <div class="flavor-desc">Base aromática do café. Presente desde o aroma seco até o final. Dá profundidade e corpo à xícara.</div>
+        <div class="flavor-intensity">
+          <div class="flavor-int-track"><div class="flavor-int-fill" data-w="82"></div></div>
+          <span class="flavor-int-label">Intensidade alta</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="temp-section r">
+      <div class="temp-label">Como evolui na xícara</div>
+      <div class="temp-track" id="tempTrack">
+        <div class="temp-item" data-idx="0" data-deg="80–90°C" data-title="Primeiro contato" data-text="O calor alto traz o mascavo e o caramelo à frente. A intensidade suprime parcialmente a acidez — é mais doce, mais denso. O aroma de frutas vermelhas já aparece em fundo." data-notes="Mascavo · Caramelo · Aroma intenso">
+          <div class="temp-dot-wrap"><div class="temp-dot"></div></div>
+          <div class="temp-deg">80–90°C</div>
+          <div class="temp-title">Primeiro contato</div>
+          <div class="temp-body">Mascavo e caramelo em destaque.</div>
+        </div>
+        <div class="temp-item" data-idx="1" data-deg="60–70°C" data-title="Ponto ideal" data-text="A temperatura perfeita para este café. O morango aparece com clareza, a acidez cítrica se equilibra com a doçura e o corpo se torna suculento. É aqui que o terroir paranaense se revela inteiro." data-notes="Morango vivo · Acidez cítrica · Corpo suculento · Floral">
+          <div class="temp-dot-wrap"><div class="temp-dot"></div></div>
+          <div class="temp-deg">60–70°C</div>
+          <div class="temp-title">Ponto ideal</div>
+          <div class="temp-body">Morango em evidência, acidez equilibrada.</div>
+        </div>
+        <div class="temp-item" data-idx="2" data-deg="40–55°C" data-title="Esfriando" data-text="A acidez se suaviza e a doçura toma conta. Notas de frutas vermelhas se amplificam — quase uma compota. O retrogosto de caramelo se alonga. Uma das fases mais complexas e prazerosas deste lote." data-notes="Frutas vermelhas · Doçura crescente · Retrogosto longo">
+          <div class="temp-dot-wrap"><div class="temp-dot"></div></div>
+          <div class="temp-deg">40–55°C</div>
+          <div class="temp-title">Esfriando</div>
+          <div class="temp-body">Frutas abertas, doçura amplificada.</div>
+        </div>
+        <div class="temp-item" data-idx="3" data-deg="Ambiente" data-title="Frio" data-text="Quase um suco de frutas. Completamente diferente do ponto quente — e igualmente impressionante. A acidez some, resta doçura limpa e um aroma que não quer ir embora. Beba sem moderação." data-notes="Suco de frutas · Doçura pura · Aroma persistente">
+          <div class="temp-dot-wrap"><div class="temp-dot"></div></div>
+          <div class="temp-deg">Frio</div>
+          <div class="temp-title">Completamente transformado</div>
+          <div class="temp-body">Quase um suco. O terroir inteiro.</div>
+        </div>
+        <div class="temp-detail" id="tempDetail"></div>
+      </div>
+    </div>
+
+    <div class="radar-section r" id="radarSection">
+      <div class="radar-chart-wrap">
+        <svg class="radar-svg" viewBox="-10 -10 220 220" id="radarSvg">
+          <g opacity=".18" stroke="var(--stone)" stroke-width="1" fill="none">
+            <polygon id="ring5" points=""/>
+            <polygon id="ring4" points=""/>
+            <polygon id="ring3" points=""/>
+            <polygon id="ring2" points=""/>
+            <polygon id="ring1" points=""/>
+          </g>
+          <g id="axisLines" stroke="var(--stone)" stroke-width="1" opacity=".3"></g>
+          <polygon id="dataPolygon" points="" fill="rgba(200,72,30,.15)" stroke="var(--red)" stroke-width="1.8" stroke-linejoin="round"/>
+          <g id="dataDots"></g>
+          <g id="axisLabels" font-family="Space Mono, monospace" font-size="9" fill="var(--ink4)" text-anchor="middle"></g>
+        </svg>
+      </div>
+      <div class="radar-legend">
+        <div class="radar-legend-head">Análise sensorial</div>
+        <div class="radar-legend-title">87,5 pontos<br><em style="font-size:.7em;color:var(--ink4)">Escala SCA</em></div>
+        <div class="radar-rows" id="radarRows"></div>
+      </div>
+    </div>
+
+    <div class="score-stamp-wrap r" id="scoreStamp">
+      <div class="score-big" id="scoreNum">0<span>,0</span></div>
+      <div class="score-right">
+        <div class="score-pts">Pontuação SCA — 100 pontos</div>
+        <div class="score-award-title">4º lugar — Categoria Natural</div>
+        <div class="score-award-event">Concurso Ficafé · Paraná</div>
+        <div class="score-divider"></div>
+        <div class="score-context">
+          Cafés acima de <strong>87 pontos</strong> são classificados como
+          <strong>Excelente</strong> pela escala SCA — o topo da hierarquia
+          de qualidade mundial. Este lote está entre os <strong>top 3%</strong>
+          da produção paranaense.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ BRIDGE ═══ -->
+<section class="bridge">
+  <span class="label r">O ritual</span>
+  <h2 class="r">Agora, <em>a extração.</em></h2>
+  <p class="r">Duas receitas — <em>V60</em> e <em>Prensa Francesa</em> — desenvolvidas pelo <em>Igor Tsunemi</em> no Lucca Lab para extrair o melhor deste lote.</p>
+</section>
+
+<!-- ═══ COMPARISON ═══ -->
+<section class="compare-section">
+  <div class="wrap">
+    <div class="compare-intro r">
+      <span class="label">Escolha o método</span>
+      <h2 style="font-size:clamp(1.8rem,4.5vw,2.6rem)">V60 ou Prensa —<br><em>depende do que você quer.</em></h2>
+      <p>O mesmo café, duas experiências completamente diferentes. Uma mais limpa e floral, outra mais densa e envolvente. Nenhuma errada — depende do momento.</p>
+    </div>
+
+    <div class="decide r">
+      <div class="decide-head">Ajuda pra decidir</div>
+      <div class="decide-q">O que você quer nessa xícara?</div>
+      <div class="decide-opts">
+        <button class="decide-opt" data-rec="v60" data-reason="O V60 filtra os óleos e deixa o morango e a acidez cítrica em evidência — limpo e floral." data-icon="☕">Algo limpo e frutado</button>
+        <button class="decide-opt" data-rec="prensa" data-reason="A prensa por imersão traz um corpo aveludado e o caramelo em destaque — reconfortante e encorpado." data-icon="🫙">Algo denso e reconfortante</button>
+        <button class="decide-opt" data-rec="v60" data-reason="O V60 é mais técnico, mas o resultado limpo vale cada detalhe. É onde o café mais aparece." data-icon="☕">Quero aprender algo novo</button>
+        <button class="decide-opt" data-rec="prensa" data-reason="A prensa é direta — despeja, aguarda, prensa. Sem curva de aprendizado, resultado consistente." data-icon="🫙">Quero algo simples e rápido</button>
+        <button class="decide-opt" data-rec="v60" data-reason="O V60 revela a acidez cítrica e o morango com clareza que a prensa não consegue — ideal para café de terroir." data-icon="☕">Quero sentir o terroir</button>
+      </div>
+      <div class="decide-result" id="decideResult">
+        <div class="decide-result-icon" id="decideIcon">☕</div>
+        <div class="decide-result-text">
+          <div class="decide-result-method" id="decideMethod">V60</div>
+          <div class="decide-result-reason" id="decideReason"></div>
+        </div>
+        <button class="decide-result-btn" id="decideCta">Usar esta receita →</button>
+      </div>
+    </div>
+
+    <div class="cmp-cards r" id="cmpCards">
+      <div class="cmp-card selected" data-m="v60" onclick="selectCard('v60')">
+        <div class="cmp-selected-badge">Selecionado</div>
+        <div class="cmp-rec-badge">✦ Lucca recomenda</div>
+        <div class="cmp-img">
+          <img src="https://i.imgur.com/FIkLaUt.png" alt="V60" loading="lazy">
+          <div class="cmp-img-overlay"></div>
+        </div>
+        <div class="cmp-body">
+          <div class="cmp-method-head"><div class="cmp-method-name">V60</div><span class="cmp-method-tag">Filtrado · Limpo</span></div>
+          <div class="cmp-rows">
+            <div class="cmp-r"><span class="cmp-rk">Tempo</span><span class="cmp-rv">~3 min</span></div>
+            <div class="cmp-r"><span class="cmp-rk">Dose</span><span class="cmp-rv">16g <small>240g de água</small></span></div>
+            <div class="cmp-r"><span class="cmp-rk">Moagem</span><span class="cmp-rv">Média-fina</span></div>
+            <div class="cmp-r"><span class="cmp-rk">Nível</span><span class="cmp-rv">Intermediário</span></div>
+          </div>
+          <div class="cmp-traits">
+            <div class="cmp-trait-row"><span class="cmp-trait-key">Clareza</span><div class="cmp-trait-bar"><div class="cmp-trait-fill red" data-w="90"></div></div><span class="cmp-trait-pct">90%</span></div>
+            <div class="cmp-trait-row"><span class="cmp-trait-key">Frutado</span><div class="cmp-trait-bar"><div class="cmp-trait-fill red" data-w="88"></div></div><span class="cmp-trait-pct">88%</span></div>
+            <div class="cmp-trait-row"><span class="cmp-trait-key">Corpo</span><div class="cmp-trait-bar"><div class="cmp-trait-fill red" data-w="48"></div></div><span class="cmp-trait-pct">48%</span></div>
+            <div class="cmp-trait-row"><span class="cmp-trait-key">Doçura</span><div class="cmp-trait-bar"><div class="cmp-trait-fill red" data-w="75"></div></div><span class="cmp-trait-pct">75%</span></div>
+          </div>
+          <div class="cmp-pills"><span class="cmp-pill">Morango vivo</span><span class="cmp-pill">Acidez cítrica</span><span class="cmp-pill">Floral</span><span class="cmp-pill">Xícara limpa</span></div>
+        </div>
+      </div>
+      <div class="cmp-card" data-m="prensa" onclick="selectCard('prensa')">
+        <div class="cmp-selected-badge">Selecionado</div>
+        <div class="cmp-img">
+          <img src="https://i.imgur.com/32EPh4R.png" alt="Prensa Francesa" loading="lazy">
+          <div class="cmp-img-overlay"></div>
+        </div>
+        <div class="cmp-body">
+          <div class="cmp-method-head"><div class="cmp-method-name">Prensa</div><span class="cmp-method-tag">Imersão · Aveludado</span></div>
+          <div class="cmp-rows">
+            <div class="cmp-r"><span class="cmp-rk">Tempo</span><span class="cmp-rv">~5 min</span></div>
+            <div class="cmp-r"><span class="cmp-rk">Dose</span><span class="cmp-rv">18g <small>306g de água</small></span></div>
+            <div class="cmp-r"><span class="cmp-rk">Moagem</span><span class="cmp-rv">Média-grossa</span></div>
+            <div class="cmp-r"><span class="cmp-rk">Nível</span><span class="cmp-rv">Iniciante</span></div>
+          </div>
+          <div class="cmp-traits">
+            <div class="cmp-trait-row"><span class="cmp-trait-key">Clareza</span><div class="cmp-trait-bar"><div class="cmp-trait-fill green" data-w="42"></div></div><span class="cmp-trait-pct">42%</span></div>
+            <div class="cmp-trait-row"><span class="cmp-trait-key">Frutado</span><div class="cmp-trait-bar"><div class="cmp-trait-fill green" data-w="65"></div></div><span class="cmp-trait-pct">65%</span></div>
+            <div class="cmp-trait-row"><span class="cmp-trait-key">Corpo</span><div class="cmp-trait-bar"><div class="cmp-trait-fill green" data-w="92"></div></div><span class="cmp-trait-pct">92%</span></div>
+            <div class="cmp-trait-row"><span class="cmp-trait-key">Doçura</span><div class="cmp-trait-bar"><div class="cmp-trait-fill green" data-w="82"></div></div><span class="cmp-trait-pct">82%</span></div>
+          </div>
+          <div class="cmp-pills"><span class="cmp-pill">Caramelo fundo</span><span class="cmp-pill">Mascavo</span><span class="cmp-pill">Aveludado</span><span class="cmp-pill">Corpo cheio</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cmp-cta r">
+      <button class="cmp-cta-btn active" id="ctaV60" onclick="selectCard('v60')">📖 Receita V60</button>
+      <button class="cmp-cta-btn" id="ctaPrensa" onclick="selectCard('prensa')">📖 Receita Prensa</button>
+    </div>
+    <div class="cmp-footnote r">Clique no método para carregar a receita completa abaixo</div>
+  </div>
+</section>
+
+<!-- ═══ METHOD SWITCH ═══ -->
+<div class="method-wrap r">
+  <div class="method-switch" id="mSwitch" data-m="v60">
+    <div class="method-pill" id="mPill"></div>
+    <button class="on" data-m="v60" onclick="setMethod('v60')">V60</button>
+    <button data-m="prensa" onclick="setMethod('prensa')">Prensa Francesa</button>
+  </div>
+</div>
+
+<!-- ═══ METHOD CONTENT ═══ -->
+<div id="mContent">
+  <div class="wrap r" style="padding-top:14px">
+    <div class="params">
+      <div class="param"><span class="param-v" id="pCoffee">16g</span><span class="param-k">Café</span></div>
+      <div class="param"><span class="param-v" id="pWater">240g</span><span class="param-k">Água</span></div>
+      <div class="param"><span class="param-v" id="pTemp">95°C</span><span class="param-k">Temperatura</span></div>
+      <div class="param"><span class="param-v" id="pGrind">Média-fina</span><span class="param-k">Moagem</span></div>
+    </div>
+  </div>
+
+  <div class="recipe-strip r">
+    <div class="recipe-who">
+      <img class="recipe-photo" src="https://i.imgur.com/I1B2AMp.jpeg" alt="Igor Tsunemi" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="recipe-fb">IT</div>
+      <div>
+        <div class="recipe-role">Receita do curador</div>
+        <div class="recipe-name">Igor Tsunemi</div>
+        <div class="recipe-sub">Curador · Lucca Cafés Especiais</div>
+      </div>
+    </div>
+    <span class="recipe-tag">✦ Lucca Lab</span>
+  </div>
+
+  <div class="wrap">
+    <div class="igor-section r">
+      <div class="igor-top">
+        <img class="igor-photo" src="https://i.imgur.com/I1B2AMp.jpeg" alt="Igor" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+        <div class="igor-fb">IT</div>
+        <div>
+          <div class="igor-role">Nota do curador</div>
+          <div class="igor-name">Igor Tsunemi</div>
+        </div>
+      </div>
+      <p class="igor-body" id="igorNote">"O Ninho do Gavião tem uma doçura natural tão pronunciada que qualquer erro de extração vai contra o café — não a favor. Escolhi <em>95°C</em> porque temperaturas menores apagam o morango. Escolhi <em>1:15</em> de janela de despejo porque mais tempo turva a acidez cítrica que dá vida à xícara. Esta receita foi pensada para o café aparecer, não para esconder nada."</p>
+    </div>
+
+    <div class="why-box r">
+      <div class="why-head" id="whyHead">Por que estas escolhas</div>
+      <div class="why-items" id="whyItems">
+        <div class="why-item"><div class="why-num">1</div><div class="why-text"><strong>95°C</strong> — temperatura alta que abre os açúcares do Natural Fermentado sem queimar a acidez delicada.</div></div>
+        <div class="why-item"><div class="why-num">2</div><div class="why-text"><strong>Pré-infusão de 30s</strong> — o CO₂ do grão recém-torrado precisa ser liberado antes para a extração ser homogênea.</div></div>
+        <div class="why-item"><div class="why-num">3</div><div class="why-text"><strong>Razão 1:15</strong> — concentração que realça o morango sem deixar a xícara pesada. Um grama a mais já muda o equilíbrio.</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap dial-wrap r">
+    <div class="dial-card">
+      <div class="dial-top"><span class="dial-title">Ajuste a dose</span><span class="ratio-pill" id="ratioPill">1 : 15</span></div>
+      <div class="ideal-tag" id="idealTag"><span class="ideal-dot"></span><span id="idealTxt">Nossa receita · 16g</span></div>
+      <div class="dose-disp"><span class="dose-n" id="doseN">16</span><span class="dose-unit">g de café</span></div>
+      <div class="dose-water">→ <b id="doseW">240</b>g de água total</div>
+      <div class="slider-row"><div class="ideal-mark" id="iMark"></div><input type="range" id="slider" min="10" max="25" value="16" step="1" class="ideal-pos"></div>
+      <div class="slider-limits"><span id="sMin">10g</span><span id="sMax">25g</span></div>
+
+      <div id="blockV60">
+        <div class="flow"><div class="flow-a flow-bloom" id="fBloom"></div><div class="flow-a flow-main" id="fMain"></div></div>
+        <div class="water-grid">
+          <div class="wg"><div class="wg-l">Pré-infusão</div><div class="wg-v" id="w0">35</div><div class="wg-s">g</div></div>
+          <div class="wg"><div class="wg-l">Despejo</div><div class="wg-v" id="w1">205</div><div class="wg-s">g</div></div>
+          <div class="wg"><div class="wg-l">Total</div><div class="wg-v" id="w2">240</div><div class="wg-s">g</div></div>
+        </div>
+      </div>
+
+      <div id="blockPrensa" style="display:none">
+        <div class="water-grid" style="margin-top:14px;padding-top:14px;border-top:1px solid rgba(0,0,0,.04)">
+          <div class="wg"><div class="wg-l">Despejo</div><div class="wg-v" id="pw0">306</div><div class="wg-s">g</div></div>
+          <div class="wg"><div class="wg-l">Infusão</div><div class="wg-v">4:00</div><div class="wg-s">min</div></div>
+          <div class="wg"><div class="wg-l">Proporção</div><div class="wg-v">1:17</div><div class="wg-s">&nbsp;</div></div>
+        </div>
+      </div>
+
+      <div class="calibration">
+        <div class="calib-head">Zona de extração</div>
+        <div class="calib-bar"><div class="calib-cursor" id="calibCursor"></div></div>
+        <div class="calib-labels"><span>Sub-extração</span><span>Ideal</span><span>Sobre-extração</span></div>
+        <div class="calib-zone" id="calibZone">— ajuste a dose —</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="timer" id="timer">
+    <span class="timer-label" id="timerLabel">Pronto?</span>
+    <span class="timer-clock" id="clock">0:00</span>
+    <button class="t-btn" id="tPlay" onclick="toggleTimer()">▶</button>
+    <button class="t-btn" onclick="resetTimer()">↺</button>
+    <button class="focus-btn" onclick="toggleFocus()">Modo foco</button>
+  </div>
+
+  <section class="wrap steps-head" id="stepsSection">
+    <span class="label r" id="stepsLabel">Passo a passo</span>
+    <h2 class="r" id="stepsTitle">Pré-infusão e<br>um despejo,<br><em>xícara limpa.</em></h2>
+
+    <div class="steps-list" id="stepsV60">
+      <div class="step active" data-step="0" onclick="goStep(0)">
+        <div class="step-img"><img src="https://i.imgur.com/vEpyXTj.gif" alt="Pré-infusão" loading="lazy"><span class="step-num">1</span></div>
+        <div class="step-head"><span class="step-title">Pré-infusão</span><span class="step-badge" data-b="bloom">+35g</span></div>
+        <div class="step-time">0:00 — 0:30 · 30 segundos</div>
+        <div class="step-body"><p class="step-text">Despeje <strong class="t-bloom">35g</strong> de água em espiral suave, do centro para fora, saturando <strong>todo</strong> o pó. A cama vai inchar — é o CO₂ se liberando. Aguarde <strong>30 segundos</strong>.</p><div class="step-prog"><div class="step-prog-fill"></div></div></div>
+      </div>
+      <div class="step" data-step="1" onclick="goStep(1)">
+        <div class="step-img"><img src="https://i.imgur.com/jobS8js.gif" alt="Despejo" loading="lazy"><span class="step-num">2</span></div>
+        <div class="step-head"><span class="step-title">Despejo principal</span><span class="step-badge" data-b="main">+205g</span></div>
+        <div class="step-time">0:30 — 1:15 · Total: <span class="t-total">240g</span></div>
+        <div class="step-body"><p class="step-text">Despeje os <strong class="t-main">205g</strong> restantes em espiral contínua. Finalize próximo de <strong>1:15</strong>. Fluxo constante. Total: <strong class="t-total">240g</strong>.</p><div class="step-prog"><div class="step-prog-fill"></div></div></div>
+      </div>
+      <div class="step" data-step="2" onclick="goStep(2)">
+        <div class="step-img"><img src="https://i.imgur.com/JnZi5eb.png" alt="Drenagem" loading="lazy"><span class="step-num">3</span></div>
+        <div class="step-head"><span class="step-title">Drenagem</span><span class="step-badge">até 3:00</span></div>
+        <div class="step-time">1:15 → antes de 3:00</div>
+        <div class="step-body"><p class="step-text">Deixe drenar completamente. Deve terminar <strong>antes dos 3 minutos</strong>. Antes de 2:30? Moa mais fino. Passou de 3:00? Moa mais grosso.</p><div class="step-prog"><div class="step-prog-fill"></div></div></div>
+      </div>
+    </div>
+
+    <div class="steps-list" id="stepsPrensa" style="display:none">
+      <div class="step active" data-step="0" onclick="goStep(0)">
+        <div class="step-img"><img src="https://i.imgur.com/p6QctOf.png" alt="Despejo" loading="lazy"><span class="step-num">1</span></div>
+        <div class="step-head"><span class="step-title">Despejo</span><span class="step-badge" data-b="pour">+306g</span></div>
+        <div class="step-time">0:00 — 0:15 · Água a 95°C</div>
+        <div class="step-body"><p class="step-text">Adicione o café. Despeje <strong class="t-pour">306g</strong> de água a <strong>95°C</strong> de uma vez, em movimento circular para saturar todo o pó.</p><div class="step-prog"><div class="step-prog-fill"></div></div></div>
+      </div>
+      <div class="step" data-step="1" onclick="goStep(1)">
+        <div class="step-img"><img src="https://i.imgur.com/NZZ2T5Y.png" alt="Infusão" loading="lazy"><span class="step-num">2</span></div>
+        <div class="step-head"><span class="step-title">Infusão</span><span class="step-badge">4 min</span></div>
+        <div class="step-time">0:15 — 4:00 · Não mexa</div>
+        <div class="step-body"><p class="step-text">Aguarde <strong>4 minutos</strong> completos. Não agite. Uma crosta densa se forma — é sinal de extração saudável.</p><div class="step-prog"><div class="step-prog-fill"></div></div></div>
+      </div>
+      <div class="step" data-step="2" onclick="goStep(2)">
+        <div class="step-img"><img src="https://i.imgur.com/dthpzHJ.png" alt="Quebrar crosta" loading="lazy"><span class="step-num">3</span></div>
+        <div class="step-head"><span class="step-title">Quebrar a crosta</span><span class="step-badge">30s</span></div>
+        <div class="step-time">4:00 — 4:30 · Com uma colher</div>
+        <div class="step-body"><p class="step-text">Com uma colher, <strong>quebre delicadamente a crosta</strong>. A borra e a espuma começam a afundar naturalmente.</p><div class="step-prog"><div class="step-prog-fill"></div></div></div>
+      </div>
+      <div class="step" data-step="3" onclick="goStep(3)">
+        <div class="step-img"><img src="https://i.imgur.com/eb1C7Qz.gif" alt="Limpar" loading="lazy"><span class="step-num">4</span></div>
+        <div class="step-head"><span class="step-title">Limpar a superfície</span><span class="step-badge">30s</span></div>
+        <div class="step-time">4:30 — 5:00 · Uma ou duas colheres</div>
+        <div class="step-body"><p class="step-text">Retire a espuma e a borra com <strong>uma ou duas colheres</strong>. Esse detalhe é o que separa a prensa especial da comum.</p><div class="step-prog"><div class="step-prog-fill"></div></div></div>
+      </div>
+      <div class="step" data-step="4" onclick="goStep(4)">
+        <div class="step-img"><img src="https://i.imgur.com/JRLro4B.png" alt="Prensar" loading="lazy"><span class="step-num">5</span></div>
+        <div class="step-head"><span class="step-title">Prensar e servir</span><span class="step-badge">15s</span></div>
+        <div class="step-time">5:00 — 5:15 · Finalização</div>
+        <div class="step-body"><p class="step-text">Pressione <strong>lentamente até o fim</strong>. Sirva <strong>imediatamente</strong> — deixar na prensa continua extraindo e amarga a xícara.</p><div class="step-prog"><div class="step-prog-fill"></div></div></div>
+      </div>
+    </div>
+
+    <div class="tip r" id="tipBlock">
+      <div class="tip-dot">✦</div>
+      <div class="tip-txt" id="tipTxt">
+        <p><strong>Calibração:</strong> terminou antes de 2:30? Moa mais fino. Passou de 3:00? Mais grosso. Um clique no moedor já muda tudo.</p>
+        <p>A água a <strong>95°C</strong> realça a doçura de morango e mascavo sem extrair amargor. Não economize no termômetro.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ═══ QR SECTION ═══ -->
+<section class="qr-section">
+  <div class="wrap">
+    <div class="qr-card r">
+      <div class="qr-img-wrap">
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&margin=10&color=1a1a1a&bgcolor=F4F1EC&data=https%3A%2F%2Fluccacafesespeciais.com.br%2F" alt="QR Code — Lucca Cafés Especias Ninho do Gavião" loading="lazy">
+      </div>
+      <div class="qr-body">
+        <div class="qr-label">Compartilhe</div>
+        <div class="qr-title">Lucca Cafés Especiais<br>no celular</div>
+        <p class="qr-desc">Escaneie para abrir este guia direto no seu celular. Cole o QR na embalagem — seu cliente abre o pacote e já tem a receita.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="closing r">
+  <h3>Extraiu bem?<br><em>Conta pra gente.</em></h3>
+  <p>Marque @luccacafesespeciais e explore o resto da curadoria.</p>
+  <div class="btns">
+    <a href="https://luccacafesespeciais.com.br/cafes/" class="btn btn-fill">Ver curadoria</a>
+    <a href="https://wa.me/554187627267?text=Ol%C3%A1%2C%20quero%20saber%20mais%20sobre%20o%20Ninho%20do%20Gavi%C3%A3o" target="_blank" rel="noopener" class="btn btn-out">WhatsApp</a>
+  </div>
+</div>
+
+<footer class="foot">
+  <div class="foot-name">Lucca Cafés Especiais</div>
+  <div class="foot-sub">O maior garimpo de café do Brasil · Desde 2002</div>
+</footer>
+
+<button class="fab" id="fab" onclick="window.print()" aria-label="Salvar PDF">
+  <svg viewBox="0 0 24 24"><path d="M12 15V3m0 12l-4-4m4 4 4-4"/><path d="M2 17l.621 2.485A2 2 0 0 0 4.561 21h14.878a2 2 0 0 0 1.94-1.515L22 17"/></svg>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
